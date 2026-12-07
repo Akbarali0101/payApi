@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav{
+    margin-top: 10px;
+    margin-left: 165px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 300px;
+}
+nav svg{
+    margin-top: 36px;
+}
+
+nav img{
+   width: 780px;
+   height: 780px;
+}
+
+nav a{
+  font-size: 15px;
+  color: #36536B;
+  font-weight: 700;
+}
+.bir a{
+    text-decoration: none;
+    color:rgba(54, 83, 107, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    display: inline;
+    margin-right: 40px;
+
+}
+.bir{
+    margin-right: 300px;
+    margin-top: 56px;
+}
+.btn{
+    width: 173px;
+    height: 48px;
+    border-radius: 24px;
+    border: none;
+    background-color: rgba(186, 66, 112, 1);
+    color: white;
+    position: relative;
+    right: 130px; top: 30px;
+    padding-left: 10px;
+  
+}
+.btn span{
+  position: relative;
+  left: 20px;
+}
+
+#img{
+    position: relative;
+    left: 1007px; top: -85px;
+}
+.hh{
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 56px;
+    color: #36536B;
+    margin-left: 185px;
+    position: relative;
+    top: -50px;
+    font-family: DM Serif Display;
+}
+
+form {
+  width: 445px;
+ 
+}
+
+.maydon {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-bottom: 2px solid #c3cad5;
+  background: transparent;
+  font-size: 16px;
+  color: #2c4059;
+}
+
+.maydon:hover {
+  border-bottom-color: #7d8fa5;
+  color: #2c4059;
+}
+
+textarea {
+  height: 90px;
+  resize: none;
+}
+
+.maydon.xato::placeholder {
+  color: #f46c6c;
+}
+
+.xato-matn {
+  display: none;
+  color: #f46c6c;
+  font-size: 12px;
+  margin: -8px 15px;
+}
+label {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+  color: #2c4059;
+}
+.poz{
+  position: relative;
+  left: -220px;
+}
+
+input {
+  width: 26px;
+  height: 26px;
+  accent-color: #b5385f;
+
+}
+button {
+  padding: 14px 50px;
+  border: 1px solid #2c4059;
+  border-radius: 30px;
+  background: transparent;
+  color: #2c4059;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #3a5670;
+  color: white;
+}
+
+.div2{
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #36536B;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 104px;
+    margin-left: 265px;
+   
+}
+.div2 h1{
+  opacity: 75%;
+  margin-top: -100px;
+  line-height: 32px;
+  font-size: 24px;
+}
+.div3{
+  margin-top: 27px;
+  margin-bottom: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 65px;
+}
+.div4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 85px;
+}
+
+section h1{
+  font-size: 48px;
+  color: #36536B;
+  position: relative;
+  left: 165px;
+}
+.quti {
+  display: flex;
+  align-items: center;
+  width: 445px;
+  height: 48px;
+  position: relative;
+  right: 165px;
+  border: 2px solid none;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.email {
+  flex: 1;
+  height: 100%;
+  padding: 0 20px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #2c4059;
+}
+
+.tugma {
+  height: 100%;
+  padding: 0 22px;
+  border: none;
+  border-radius: 24px;
+  background-color: rgba(186, 66, 112, 1);
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+ 
+}
+section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 93px;
+  
+}
+footer{
+  background-color: #1B262F;
+  height: 100px;
+  margin-top: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 165px;
+  padding-right: 165px;
+}
+footer a{
+  font-size: 15px;
+  font-weight: 400;
+  color: #FBFCFE;
+  text-decoration: none;
+  opacity: 70%;
+}
+.foot{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 64px;
+}
+.about{
+  display: flex;
+  gap: 40px;
+}
+.end{
+  display: flex;
+  gap: 24px;
+}
